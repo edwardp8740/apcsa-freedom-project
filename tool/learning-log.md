@@ -38,7 +38,7 @@
         * ```java
             var rotation = 0
             ```
-            * **NOTE**: Variables can change to anything, so it can change from numbers to text, becareful for this.
+            * **NOTE**: Variables can change to anything, so it can change from numbers to text, becareful for this.78
         * Sub-variables are basically variables within variables, like specifying from living room to the table in the living room
             * ```Java
                 func run():
@@ -48,6 +48,23 @@
             *  it has x and y sub-variables. They respectively control the horizontal and vertical size of the game entity.
                 * To access those X and Y sub-components, you add a dot (".") after the variable name.
 
+### 11/16/26
+* Today I have learned how to loop code, it's different than from something like js and java
+    * ```java
+        func _processed(delta):
+            rotate(.05)
+        ```
+        * Delta represents a time difference. It's the time it took Godot to complete the previous frame, in seconds.
+* I also learned about using delta to make gameplay smoother and less buggy.
+    * ```java
+        func _processed(delta):
+            rotate(3.0*delta)
+        ```
+        * When multiplying by delta, you make motion time-dependent rather than frame-dependent. That's essential to make your game consistent and fair.
+    * The time it takes to display a new frame varies.
+        * If you don't take that time into account in your code, your game will have gameplay issues and bugs. Godot provides that time to the _process() function through the delta parameter.
+        * Example [here](https://gdquest.github.io/learn-gdscript/#time-delta) for what is said above
+    * Frame times vary from computer to computer and from frame to frame during gameplay. Because frame times vary, if delta is not used, movement speed will differ for each player, making the game inconsistent and messy.
 
 
 <!-- 
