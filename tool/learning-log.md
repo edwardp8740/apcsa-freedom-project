@@ -99,6 +99,40 @@
             print("You're fast!")
     ```  
     * Extra: `print("")` is used to print something to the screen
+
+### 11/30/26
+* Use multiplication for games
+    * this can be done in a way where each time you level up in a game, your max health increase
+    * ex:
+    ```Java
+        var level=1
+        var max_health=100
+        func level_up():
+            level+=1
+            max_health*=1.1
+    ```
+* Vector2 is a 2D vector that represents 2D coordinates
+    * In Godot, 2D vectors are a common value type named Vector2,
+    * they store two decimal numbers: one for the X coordinate and one for the Y coordinate.
+    * They allow you to represent a character's movement speed and direction, calculate the distance to a target, and more, with little code.
+        * look at [example](https://gdquest.github.io/learn-gdscript/#2d-vectors) in lesson to see what you can do with Vector2
+    * Scale and Position is a Vector2
+        * ex:
+            ```Java
+                func level_up():
+                scale+= Vector2( 0.2, 0.2)
+            ```
+            * The code Vector2(0.2, 0.2) constructs a new Vector2 value with its x set to 0.2 and its y set to 0.2, respectively.
+
+* You can use a while loop to make the computer repeat a block of code until you meet a specific condition or decide to break from the loop.
+    * ex:
+        ```Java
+            var number = 1
+            while number < 4:
+                print(number)
+                number += 1
+        ```
+        * If you're not careful, your while loop can run infinitely. In that case, the application will freeze
  <!--
 - Links you used today (websites, videos, etc)
 - Things you tried, progress you made, etc
