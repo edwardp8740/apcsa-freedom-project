@@ -122,7 +122,7 @@
                 func level_up():
                 scale+= Vector2( 0.2, 0.2)
             ```
-            * The code Vector2(0.2, 0.2) constructs a new Vector2 value with its x set to 0.2 and its y set to 0.2, respectively.
+            * .The code Vector2(0.2, 0.2) constructs a new Vector2 value with its x set to 0.2 and its y set to 0.2, respectively.
 
 * You can use a while loop to make the computer repeat a block of code until you meet a specific condition or decide to break from the loop.
     * ex:
@@ -133,6 +133,53 @@
                 number += 1
         ```
         * If you're not careful, your while loop can run infinitely. In that case, the application will freeze
+### 12/13/26
+* Unlike while loops, for loops don't run forever, so you're much less likely to get infinite loop bugs in your game. We recommend using for loops instead of while loops because of this.
+    * ex: (THE CODE BELOW IS A **WHILE** LOOP)
+        ```Java
+            var number = 0
+            while number < 3:
+                cell += Vector2(1,1)
+        ```
+    * (THIS IS WHAT IT WOULD lOOK LIKE AS A **FOR** LOOP)
+        ```Java
+            for number in range(3):
+            cell += Vector2(1,1)
+        ```
+    * Godot has the helper function range(). Calling range(n) creates a list of numbers from 0 to n - 1.
+        * So calling range(3) outputs the list of numbers [0, 1, 2], and range(5) outputs [0, 1, 2, 3, 4].*
+    * Notice that number is just a temporary variable. You create it when defining the loop, and the loop takes care of changing its value. Also, you can name this variable anything you want.
+    * 
+        ```Java
+            for element in [3,5,7]:
+            print(element)
+        ```
+* We write arrays this way in GDScript:
+
+    * 
+        ```Java
+            var name = [value_1 , value_2 , ...]
+        ```
+        * You start with an opening square bracket. Then, you write comma-separated values that compose the array. Finally, you need a closing square bracket to complete the array.
+
+    * Here are a couple of valid arrays. Notice how you can mix values, and how they don't need to follow one another.
+
+        * 
+            ```Java
+                [1 , 2 , 6, 7]
+                [Vector2(0,0), Vector2(4,3), 5, -1.0]
+            ```
+            * Because arrays themselves are a value type, just like numbers or Vector2, we can assign arrays to variables to reaccess them later.
+    * In computer programming, we use arrays all the time. Precisely, you'll use them whenever you need to store a list of things. You always need lists of things in games:
+        * The player's party in an RPG.
+        * The items in the player's inventory.
+        * The high scores in an arcade game.
+        * The objects in the game world.
+    
+        All of those and many more rely on arrays.
+
+
+
  <!--
 - Links you used today (websites, videos, etc)
 - Things you tried, progress you made, etc
